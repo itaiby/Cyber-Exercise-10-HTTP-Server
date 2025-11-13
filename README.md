@@ -1,4 +1,4 @@
-Exercise 6: HTTP Server
+Exercise 10: HTTP Server
 
 המשימה:
 כתבו שרת HTTP שיודע לבצע חיבור של שני מספרים. 
